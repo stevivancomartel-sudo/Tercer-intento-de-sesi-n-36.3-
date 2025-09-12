@@ -19,6 +19,30 @@
     background-color: blanchedalmond;
     border-style: dashed;
     border-color: gray;
-    margin-left: 550 px;
-    margin-right: 550 px;
+    margin-right: 350px;
+    margin-left: 350px;
+    font-size: 18px;
+}
+
+.subtitulodos{
+    background-color: gray;
+    color: bisque;
+    text-align: center;
+    margin-left: 400px;
+    margin-right: 400px;
+    border-radius: 15px;
+    font-size: 18px;
+ }
+
+ .listados{
+    background-color: blanchedalmond;
+    border-style: dashed;
+    border-color: gray;
+    margin-left: 350px;
+    margin-right: 350px;
+    font-size: 18px;
+}
+
+.emoji{
+    font-size: 50px;
 }
