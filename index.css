@@ -1,0 +1,24 @@
+.titulo{
+    background-color: bisque;
+    text-align: center;
+    color: gray;
+    font-size: 45px;
+}
+
+.subtitulo{
+    background-color: gray;
+    color: bisque;
+    text-align: center;
+    margin-left: 480px;
+    margin-right: 480px;
+    border-radius: 15px;
+    font-size: 18px;
+ }
+
+.lista{
+    background-color: blanchedalmond;
+    border-style: dashed;
+    border-color: gray;
+    margin-left: 550 px;
+    margin-right: 550 px;
+}
